@@ -20,7 +20,7 @@ class ViewController: UIViewController, UITableViewDelegate, UITableViewDataSour
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         let celda = TablaContacto.dequeueReusableCell(withIdentifier: "Cell", for: indexPath)
         celda.textLabel?.text = contactos[indexPath.row].nombre
-        celda.detailTextLabel?.text = "\(contactos[indexPath.row].telefono ?? \"\") | \(contactos[indexPath.row].direccion ?? \"\")"
+        celda.detailTextLabel?.text = "\(contactos[indexPath.row].telefono ?? "") | \(contactos[indexPath.row].direccion ?? "")"
         return celda
     }
 
