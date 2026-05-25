@@ -7,7 +7,7 @@ class ViewController: UIViewController, UITableViewDelegate, UITableViewDataSour
     @IBOutlet weak var TablaContacto: UITableView!
     
     // Arreglo que almacena los contactos obtenidos desde Core Data
-    var contactos = [Contacto]
+    var contactos = [Contacto]()
     
     // MARK: - UITableViewDataSource
     
